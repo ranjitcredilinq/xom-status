@@ -6,7 +6,8 @@ sites:
     url: https://xofmarketing.com
 
 status-website:
-  baseUrl: /xom-status
+  cname: status.xofmarketing.com
+  baseUrl: /
   name: X of Marketing Status
   introTitle: "X of Marketing service status"
   introMessage: "Live status of the parts of X of Marketing our customers use. Checked every 5 minutes."
